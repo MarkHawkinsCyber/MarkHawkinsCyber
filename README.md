@@ -126,17 +126,30 @@ I'm particularly interested in pragmatic cyber defence: controls that **reduce m
 
 *Credentials listed here were earned during my career; some may have expired. See my [LinkedIn profile](https://www.linkedin.com/in/mark-hawkins-1935261/) for the latest credential details and status.*
 
-## 🚧 Cybersecurity portfolio roadmap
+## 🔬 Cybersecurity engineering portfolio
 
-I'm interested in publishing **sanitised or simulated** examples that demonstrate how I approach detection, incident response and information security improvement. These are **planned portfolio topics**, not claims of public work already completed.
+These repositories contain **defensive, educational examples** built around
+practical Security Operations problems. They are public lab resources rather
+than production deployments or copies of employer systems.
 
-- [ ] **Threat hunting library** — example Microsoft Defender / Sentinel hunting queries using test data.
-- [ ] **Vulnerability management dashboard** — risk-based prioritisation, remediation tracking and meaningful metrics.
-- [ ] **Incident response playbooks** — practical, repeatable investigation and escalation workflows.
-- [ ] **Security control assessment** — simulated ISO 27001 / NIST CSF control-gap and remediation exercise.
+| Project | What it demonstrates |
+|:--|:--|
+| [🔎 Defender XDR Threat Hunting](https://github.com/MarkHawkinsCyber/defender-xdr-threat-hunting) | KQL hunts for PowerShell misuse, suspicious process trees, persistence, RDP activity and investigative triage. |
+| [🛡️ Sentinel Detection Engineering](https://github.com/MarkHawkinsCyber/sentinel-detection-engineering) | Entra/Windows/Azure analytic hypotheses, KQL, investigation guidance and detection validation discipline. |
+| [📊 Vulnerability Prioritisation Toolkit](https://github.com/MarkHawkinsCyber/vulnerability-prioritization-toolkit) | Offline Python tool for transparent risk scoring, SLA tracking, reporting and unit tests using synthetic data. |
+| [🚨 Incident Response Playbooks](https://github.com/MarkHawkinsCyber/incident-response-playbooks) | Seven scenario-driven incident response playbooks, evidence templates and a fictional tabletop exercise. |
 
-> 🔒 **Security note:** Any examples published here will use synthetic or sanitised data. Employer-specific systems, configurations, credentials and sensitive findings will not be published.
+> **Note:** Published examples use synthetic or generic content; Microsoft
+> hunting queries/detection rules must be validated against a licensed,
+> authorised tenant before operational use. No confidential employer data or
+> production incident records are shared in these repositories.
 
+### Portfolio development priorities
+
+- [ ] Validate and tune Defender/Sentinel KQL with approved test telemetry.
+- [ ] Add documented test results and false-positive/coverage limitations.
+- [ ] Extend vulnerability analytics using verified, sanitised scanner inputs.
+- [ ] Create more useful incident response tabletop exercises and templates.
 ---
 
 <div align="center">
